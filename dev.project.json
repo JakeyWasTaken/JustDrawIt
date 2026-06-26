@@ -1,0 +1,19 @@
+{
+  "name": "JustDrawIt",
+  "emitLegacyScripts": false,
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "JustDrawIt": {
+        "$path": "src"
+      }
+    },
+
+    "StarterPlayer": {
+      "Client": {
+        "$path": "dev"
+      }
+    }
+  }
+}
